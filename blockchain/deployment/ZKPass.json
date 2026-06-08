@@ -1,0 +1,12 @@
+{
+  "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "abi": [
+    "constructor(address)",
+    "event UIDRegistered(string indexed,uint256)",
+    "function checkUID(string) view returns (bool)",
+    "function registerUID(string,uint256)",
+    "function uidToPublicKey(string) view returns (uint256)",
+    "function verifier() view returns (address)",
+    "function verifyProof(string,uint256[2],uint256[2][2],uint256[2]) view returns (bool)"
+  ]
+}
